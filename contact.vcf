@@ -1,10 +1,10 @@
-
 BEGIN:VCARD
 VERSION:3.0
-N:Abaja;Ezekiel;S.;Engr.;ECE\, ECT
-FN:Engr. Ezekiel S. Abaja\, ECE\, ECT\,LPT
+N:Abaja;Ezekiel;S.;Engr.;ECE\, ECT\, LPT
+FN:Engr. Ezekiel S. Abaja\, ECE\, ECT\, LPT
 ORG:MaraCare Medical Devices Inc.
 TITLE:Engineering Supervisor
-TEL;TYPE=CELL:+639949205867
-EMAIL;TYPE=WORK:maracaremed.services@gmail.com
+TEL;TYPE=CELL,VOICE:+639949205867
+EMAIL;TYPE=INTERNET,WORK:maracaremed.services@gmail.com
+PHOTO;ENCODING=b;TYPE=JPEG:BASE64_IMAGE_DATA
 END:VCARD
